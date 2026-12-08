@@ -1,0 +1,23 @@
+/* @name Lime */
+/* @appearance dark */
+--electric-blue: #0000f2;
+--background: #202020;
+--foreground: #CCFE08;
+--muted-foreground: #CCFE08;
+--primary: #CCFE08;
+--brand: #CCFE08;
+--today: #CCFE08;
+--warning: #b45309;
+--destructive: #d32f2f;
+--event-color: #CCFE08;
+--event-background: #CCFE08;
+--event-foreground: #202020;
+--surface-tint: #CCFE08;
+--surface-tint-step: 6%;
+--radius: 0px;
+--font-heading: var(--font-mono);
+--font-button: var(--font-mono);
+--font-numerical: var(--font-mono);
+--text-heading--transform: uppercase;
+--text-button--transform: uppercase;
+--text-numerical--transform: uppercase;
