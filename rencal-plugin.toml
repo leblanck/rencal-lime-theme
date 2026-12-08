@@ -1,6 +1,6 @@
 id = "leblanck.lime"
 name = "Lime"
-description = "A dark contrasting theme of Electric Blue"
+description = "A dark, high-contrast theme for renCal, with lime green on charcoal, square corners, and uppercase monospace headings."
 min_rencal_version = "0.8.0"
 
 [[contributes.themes]]
